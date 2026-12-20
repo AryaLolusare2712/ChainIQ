@@ -1,0 +1,72 @@
+{
+  "task": "demand-30",
+  "source_sha256": {
+    "olist_orders.csv": "8df58ef3d2d7e9944010f7beecd9b75367f5588ec6e3c91cec19ae3345ef9ecf",
+    "olist_items.csv": "4f6abdbbc94036d0df4a76fa0520c072e31a40119d70f7f370fba1e2285d2bcb"
+  },
+  "features": [
+    "units_7d",
+    "units_28d",
+    "previous_units_28d",
+    "active_days_28d"
+  ],
+  "eligible_from": "2018-04-01",
+  "splits": {
+    "train": {
+      "rows": 3100,
+      "entities": 100,
+      "first_origin": "2017-02-28",
+      "last_origin": "2017-09-26",
+      "last_label_day": "2017-10-26"
+    },
+    "validation": {
+      "rows": 1700,
+      "entities": 100,
+      "first_origin": "2017-11-07",
+      "last_origin": "2018-02-27",
+      "last_label_day": "2018-03-29"
+    },
+    "test": {
+      "rows": 1800,
+      "entities": 100,
+      "first_origin": "2018-04-03",
+      "last_origin": "2018-07-31",
+      "last_label_day": "2018-08-30"
+    }
+  },
+  "validation": {
+    "Linear": {
+      "mae": 0.738968504927579,
+      "rmse": 2.0463750782794614,
+      "mape_percent": 84.82992896565521,
+      "mape_nonzero_rows": 379
+    },
+    "RandomForest": {
+      "mae": 0.8191554775259614,
+      "rmse": 2.0772514182258557,
+      "mape_percent": 69.97914788480428,
+      "mape_nonzero_rows": 379
+    },
+    "XGBoost": {
+      "mae": 0.8723403215408325,
+      "rmse": 2.1101813316345215,
+      "mape_percent": 68.78606363381445,
+      "mape_nonzero_rows": 379
+    }
+  },
+  "winner": "Linear",
+  "test": {
+    "mae": 0.3926273434992437,
+    "rmse": 1.2440078465744377,
+    "mape_percent": 95.35884503493516,
+    "mape_nonzero_rows": 220
+  },
+  "test_recent_rate_baseline": {
+    "mae": 0.41944444444444445,
+    "rmse": 1.3678131079985667,
+    "mape_percent": 106.73085504863103,
+    "mape_nonzero_rows": 220
+  },
+  "version": "demand-30-3db866fca9b33619",
+  "sha256": "3db866fca9b3361910f5e36b86ad167b6b7edb3f31f8c965824a2c1393cee41b"
+}

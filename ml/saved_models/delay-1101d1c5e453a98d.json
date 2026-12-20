@@ -1,0 +1,78 @@
+{
+  "dataset": "Olist orders",
+  "profile": {
+    "source_rows": 99441,
+    "missing_timestamps": 2966,
+    "eligible": 95958,
+    "source_sha256": "8df58ef3d2d7e9944010f7beecd9b75367f5588ec6e3c91cec19ae3345ef9ecf"
+  },
+  "features": [
+    "processing_days",
+    "promised_transit_days"
+  ],
+  "selection": "highest validation average precision; threshold maximizes validation F1",
+  "splits": {
+    "train": {
+      "rows": 54432,
+      "late_rate": 0.047912992357436804,
+      "first_dispatch": "2016-10-08 10:34:01",
+      "last_dispatch": "2018-03-03 12:13:25",
+      "last_delivery": "2018-03-05 23:58:29"
+    },
+    "validation": {
+      "rows": 17652,
+      "late_rate": 0.08627917516428733,
+      "first_dispatch": "2018-03-06 00:03:58",
+      "last_dispatch": "2018-05-26 08:16:00",
+      "last_delivery": "2018-05-28 23:56:26"
+    },
+    "test": {
+      "rows": 19195,
+      "late_rate": 0.02995571763480073,
+      "first_dispatch": "2018-05-29 05:54:00",
+      "last_dispatch": "2018-08-29 20:01:00",
+      "last_delivery": "2018-10-17 13:22:46"
+    }
+  },
+  "validation": {
+    "LogisticRegression": {
+      "accuracy": 0.8247790618626785,
+      "precision": 0.1544894366197183,
+      "recall": 0.2304661851608667,
+      "f1": 0.18498023715415018,
+      "roc_auc": 0.58462542663759,
+      "average_precision": 0.15606579670176943,
+      "threshold": 0.06486367753036588
+    },
+    "RandomForest": {
+      "accuracy": 0.7258101065035123,
+      "precision": 0.1358946212952799,
+      "recall": 0.40643466841759684,
+      "f1": 0.20368542283645935,
+      "roc_auc": 0.6209273948423143,
+      "average_precision": 0.17930520797876048,
+      "threshold": 0.05318480903721058
+    },
+    "XGBoost": {
+      "accuracy": 0.7532857466576025,
+      "precision": 0.14653020469296055,
+      "recall": 0.3854235062376888,
+      "f1": 0.21233496111412553,
+      "roc_auc": 0.6357601205025128,
+      "average_precision": 0.17939128977585014,
+      "threshold": 0.05025286599993706
+    }
+  },
+  "winner": "XGBoost",
+  "threshold": 0.05025286599993706,
+  "test": {
+    "accuracy": 0.7468611617608752,
+    "precision": 0.07617728531855955,
+    "recall": 0.6695652173913044,
+    "f1": 0.13679161485166105,
+    "roc_auc": 0.7683496474104516,
+    "average_precision": 0.2150414283631239
+  },
+  "version": "delay-1101d1c5e453a98d",
+  "sha256": "1101d1c5e453a98d795397d6c8ee12b2c21530cc84dfb18a6fd0f39e18381ceb"
+}

@@ -1,0 +1,79 @@
+{
+  "selection": "validation macro F1, train only, no test tuning",
+  "validation_macro_f1": {
+    "balanced_forest_8": 0.32713678345048086,
+    "balanced_forest_20": 0.3309900903677369,
+    "balanced_extra_10": 0.30963186662839776,
+    "balanced_extra_30": 0.3103065766483852,
+    "balanced_hist": 0.3268214828995652,
+    "xgb_weighted": 0.3258682168501534
+  },
+  "winner": "balanced_forest_20",
+  "winner_test": {
+    "Low": {
+      "precision": 0.6663669064748201,
+      "recall": 0.3091364205256571,
+      "f1-score": 0.4223425477343973,
+      "support": 2397.0
+    },
+    "Medium": {
+      "precision": 0.2787958115183246,
+      "recall": 0.5259259259259259,
+      "f1-score": 0.3644140290846878,
+      "support": 810.0
+    },
+    "High": {
+      "precision": 0.17003105590062112,
+      "recall": 0.30374479889042993,
+      "f1-score": 0.21801891488302638,
+      "support": 721.0
+    },
+    "accuracy": 0.3528513238289206,
+    "macro avg": {
+      "precision": 0.3717312579645886,
+      "recall": 0.379602381780671,
+      "f1-score": 0.3349251639007038,
+      "support": 3928.0
+    },
+    "weighted avg": {
+      "precision": 0.495340751897743,
+      "recall": 0.3528513238289206,
+      "f1-score": 0.3728925886223547,
+      "support": 3928.0
+    }
+  },
+  "current_test": {
+    "Low": {
+      "precision": 0.6313703284258211,
+      "recall": 0.4651647893199833,
+      "f1-score": 0.535671390823925,
+      "support": 2397.0
+    },
+    "Medium": {
+      "precision": 0.2679153094462541,
+      "recall": 0.40617283950617283,
+      "f1-score": 0.3228655544651619,
+      "support": 810.0
+    },
+    "High": {
+      "precision": 0.15203426124197003,
+      "recall": 0.19694868238557559,
+      "f1-score": 0.1716012084592145,
+      "support": 721.0
+    },
+    "accuracy": 0.40376782077393075,
+    "macro avg": {
+      "precision": 0.3504399663713484,
+      "recall": 0.35609543707057717,
+      "f1-score": 0.3433793845827671,
+      "support": 3928.0
+    },
+    "weighted avg": {
+      "precision": 0.46843757134511693,
+      "recall": 0.40376782077393075,
+      "f1-score": 0.42496178569776555,
+      "support": 3928.0
+    }
+  },
+  "caveat": "Conditional on at least one future delivery; overlapping supplier windows are correlated."
+}

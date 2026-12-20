@@ -1,0 +1,11 @@
+.git
+.env
+.env.*
+!.env.example
+.venv
+.local
+**/node_modules
+**/__pycache__
+frontend/dist
+ml/datasets
+tests
