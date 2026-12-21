@@ -12,7 +12,7 @@ const groups=[
   ['Workspace',[['/','Overview',LayoutDashboard],['/alerts','Alerts',Bell],['/reports','Reports',FileBarChart]]],
   ['Operations',[['/suppliers','Suppliers',Building2],['/products','Products',Boxes],['/orders','Purchase orders',ClipboardList],['/shipments','Shipments',Truck]]],
   ['Intelligence',[['/demand','Demand forecast',ChartNoAxesCombined],['/risk','Supplier risk',ShieldCheck],['/assistant','AI assistant',MessageSquareText]]]]
-function Brand(){return <div className="brand"><span><Network size={23}/></span>SupplyMind</div>}
+function Brand(){return <div className="brand"><span><Network size={23}/></span>ChainIQ</div>}
 function Status(){
   const r=useData(()=>get('/health'),[])
   return <section className="panel"><h2>System status</h2><State resource={r}>{d=><p>MySQL · {d.database} · Schema {d.revision}</p>}</State><button onClick={r.reload}>Check connection</button></section>
@@ -23,7 +23,7 @@ function Entry({onLogin}) {
   return <main className="entry"><section className="entry-cover"><Brand/><div className="cover-copy"><Network size={54}/>
     <h1>Supply chain<br/>intelligence</h1><p>Track shipments, forecast demand and review supplier risk.</p></div>
     <div className="cover-line"><Truck/><span/><Boxes/><span/><Building2/></div></section>
-    <section className="entry-form"><h1>{register?'Create an account':'Sign in to SupplyMind'}</h1><p>{register?'New accounts have Analyst access.':'Access your operations workspace.'}</p>
+    <section className="entry-form"><h1>{register?'Create an account':'Sign in to ChainIQ'}</h1><p>{register?'New accounts have Analyst access.':'Access your operations workspace.'}</p>
     <form onSubmit={e=>{const body=values(e);act.run(async()=>{if(register)await api.post('/auth/register',body);const token=(await api.post('/auth/login',body)).data.access_token;api.defaults.headers.common.Authorization='Bearer '+token;onLogin(await get('/auth/me'))})}}>
     <Field name="email" title="Email address" type="email" autoComplete="username"/><Field name="password" type="password" minLength={12} autoComplete={register?'new-password':'current-password'}/>
     <ErrorNote error={act.error}/><button className="primary" disabled={act.busy}>{register?'Register':'Sign in'}<ChevronRight size={16}/></button></form>

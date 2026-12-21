@@ -1,10 +1,10 @@
-# SupplyMind
+# ChainIQ - An Intelligent Supply Chain Platform
 
 **AI-powered supply chain intelligence, forecasting, and risk analysis.**
 
-SupplyMind brings procurement, shipment tracking, inventory, and predictive analytics into one workspace. It helps teams monitor operations, estimate shipment delays and supplier risk, forecast demand, and explore evidence-backed reports with an optional Gemini-powered assistant.
+ChainIQ brings procurement, shipment tracking, inventory, and predictive analytics into one workspace. It helps teams monitor operations, estimate shipment delays and supplier risk, forecast demand, and explore evidence-backed reports with an optional Gemini-powered assistant.
 
-![SupplyMind operations dashboard with demonstration data](docs/dashboard.png)
+![ChainIQ operations dashboard with demonstration data](docs/dashboard.png)
 
 ## Features
 
@@ -54,7 +54,7 @@ Copy the environment template only on first setup. Generate a JWT secret with `p
 Load synthetic fixtures with the MySQL CLI. Adjust the port for a custom instance.
 
 ```powershell
-mysql -h 127.0.0.1 -P 3306 -u supplymind -p supplymind -e "source database/seed_data.sql"
+mysql -h 127.0.0.1 -P 3306 -u chainiq -p chainiq -e "source database/seed_data.sql"
 ```
 
 Start the following in separate terminals.

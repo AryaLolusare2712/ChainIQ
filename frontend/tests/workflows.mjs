@@ -86,7 +86,7 @@ try {
   await page.getByRole('heading',{name:'Monthly shipment activity'}).waitFor()
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth <= innerWidth))
   await button('Toggle navigation').click();await button('Sign out').click()
-  await page.getByRole('heading',{name:'Sign in to SupplyMind'}).waitFor()
+  await page.getByRole('heading',{name:'Sign in to ChainIQ'}).waitFor()
   assert.deepEqual(errors,[])
   console.log('Browser workflows passed, including PDF export and mobile navigation.')
 } finally { await browser.close() }
