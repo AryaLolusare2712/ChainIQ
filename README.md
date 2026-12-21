@@ -4,6 +4,8 @@
 
 SupplyMind brings procurement, shipment tracking, inventory, and predictive analytics into one workspace. It helps teams monitor operations, estimate shipment delays and supplier risk, forecast demand, and explore evidence-backed reports with an optional Gemini-powered assistant.
 
+![SupplyMind operations dashboard with demonstration data](docs/dashboard.png)
+
 ## Features
 
 - **Operations:** Manage suppliers, products, purchase orders, shipments, warehouses, and inventory movements.
@@ -260,3 +262,7 @@ Supply Chain Managers and Admins can create warehouses and record inventory move
 New demand forecasts store their exact 56 daily inputs with the model version. Older rows remain available with a null snapshot. The supplier-risk model is evaluated on historical Olist data; validate it on the intended business's operational history before relying on its estimates.
 
 The assistant supports predefined reports, including open shipments, outstanding orders, inventory, demand, supplier risk, and delivery performance. It offers supported examples for unrecognized questions. Raw questions remain local.
+
+## License
+
+Distributed under the [MIT License](LICENSE).
