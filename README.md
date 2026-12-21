@@ -1,6 +1,33 @@
 # SupplyMind
 
-The platform provides a React/Vite system status page, FastAPI health endpoint, and a versioned MySQL schema. The browser calls `/api/health` through Vite. FastAPI reads the Alembic revision from MySQL and returns HTTP 503 when the database or revision is unavailable.
+**AI-powered supply chain intelligence, forecasting, and risk analysis.**
+
+SupplyMind brings procurement, shipment tracking, inventory, and predictive analytics into one workspace. It helps teams monitor operations, estimate shipment delays and supplier risk, forecast demand, and explore evidence-backed reports with an optional Gemini-powered assistant.
+
+## Features
+
+- **Operations:** Manage suppliers, products, purchase orders, shipments, warehouses, and inventory movements.
+- **Predictions:** Estimate shipment delays and supplier risk; forecast demand over 7, 30, and 90 days.
+- **Dashboards and alerts:** Explore operational charts, printable reports, and alerts for delays, supplier risk, and shortages.
+- **Supply chain assistant:** Query permission-checked reports that distinguish MySQL facts, model predictions, and recommendations.
+- **Access control:** JWT authentication and role-based permissions for analysts, procurement managers, supply chain managers, and administrators.
+
+## Technology
+
+| Layer | Technology |
+| --- | --- |
+| Frontend | React, Vite |
+| Backend | Python, FastAPI, SQLAlchemy, Alembic |
+| Database | MySQL |
+| Machine learning | scikit-learn, XGBoost |
+| AI assistant | Google Gemini (optional) |
+| Deployment | Docker Compose, Nginx |
+
+## Getting started
+
+Use [Docker Compose](#docker-compose-deployment) for a containerized deployment or follow the local setup below. Docker setup requires a configured `.env` file and an initial administrator; prediction models must be registered before use.
+
+> Models are trained on historical Olist data. Validate predictions against your own operational data before relying on them.
 
 ## Local setup
 
