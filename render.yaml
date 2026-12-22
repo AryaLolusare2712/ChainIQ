@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: chainiq
+    runtime: docker
+    plan: free
+    dockerfilePath: ./render/Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ALLOW_PUBLIC_REGISTRATION
+        value: "false"
