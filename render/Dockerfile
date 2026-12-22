@@ -13,7 +13,7 @@ COPY backend /app/backend
 COPY ml/saved_models /app/ml/saved_models
 COPY ml/register_delay.py /app/ml/register_delay.py
 COPY --from=frontend /build/dist /app/frontend/dist
-COPY render/start.sh /app/start.sh
+COPY render/ /app/render/
 ENV PYTHONPATH=/app/backend
 WORKDIR /app/backend
-CMD ["sh", "/app/start.sh"]
+CMD ["sh", "/app/render/start.sh"]
